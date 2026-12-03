@@ -1,0 +1,7 @@
+{
+  "empirical_group_coverage": 0.8833333333333333,
+  "marginal_record_coverage": 0.9898148148148148,
+  "n_groups": 360,
+  "n_records": 4320,
+  "scope": "diagnostic coverage of C* if present, otherwise bottom; not a robot safety proof"
+}

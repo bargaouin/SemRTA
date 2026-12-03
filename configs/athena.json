@@ -1,0 +1,8 @@
+{
+  "n_groups": 800,
+  "seeds": [0, 1, 2, 3, 4],
+  "alpha": 0.1,
+  "dt": 0.1,
+  "horizon": 30.0,
+  "output": "results/controlled_athena"
+}

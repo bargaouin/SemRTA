@@ -1,0 +1,67 @@
+{
+  "alpha": 0.1,
+  "asr_model": "small.en",
+  "beam": 5,
+  "bootstrap": 1500,
+  "dt": 0.2,
+  "groups_per_seed": 300,
+  "horizon_s": 24.0,
+  "llm_model": "Qwen/Qwen2.5-3B-Instruct",
+  "llm_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "methods": [
+    "semrta",
+    "no_multiple",
+    "no_calibration",
+    "no_unknown",
+    "no_meet",
+    "no_goal_check",
+    "no_filter",
+    "no_margin",
+    "no_reachability",
+    "no_temporal_gate",
+    "pooled_map_filtered",
+    "pooled_map_unfiltered",
+    "all_candidates",
+    "conformal_singleton",
+    "confidence_threshold",
+    "oracle",
+    "always_hold",
+    "asr_top1_filtered",
+    "asr_top1_unfiltered"
+  ],
+  "nbest": 5,
+  "noise": "pink",
+  "output": "results/frozen_v2_fresh",
+  "prompt_sha256": "8b0d075b95769b4ea9a8c77b165b5b399a983cc7c12f2c214a5b51d4ab58d97d",
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "snr_db": [
+    20.0,
+    5.0,
+    0.0
+  ],
+  "source_sha256": {
+    "scripts/run_frozen_v2_study.py": "b40a1a96f4dc69344056f74353e1949261a5f73c69d7074c858b6d374075a979",
+    "src/semrta/__init__.py": "9f638dabf9d974cce8f4cab7bd013df3fac73230a5042066387e1ee8e5d95217",
+    "src/semrta/cli.py": "ff399316426c84a61178d999bef9daf40cbe3af9e25a6d9595cf347d9116c95b",
+    "src/semrta/contracts.py": "606d220ad437460d3ed5653e7be4aba85344a9b766ff65ac81302ec6547e1991",
+    "src/semrta/dataset.py": "b7b77fafef8b99cbb47dd0d825a9e9a7ff0ca72042c458999e3ee80d1cf8165f",
+    "src/semrta/experiment.py": "6be856d0a7121f81b314be09b4c3a3dd7043613d5d028483fc7ff81dd7c0dba6",
+    "src/semrta/geometry.py": "61a70394c309add25861197d7f495ceb406ed62b88826831934683c467966418",
+    "src/semrta/io.py": "b59fa74c80be009c3f5bdd8ee86a6e8889901f2c0ea6f79e3453c1c192daf117",
+    "src/semrta/methods.py": "ef83ef47810ae96bb5ca4ae91093772ba0b703be9166864aac783b36eea071e4",
+    "src/semrta/parser_v2.py": "a8e37d99e627a76f176388f31b6407adc374d825d2ab19a825d52bfb7e12c4e9",
+    "src/semrta/reporting.py": "f2c95ac46834d1ff8580a06c60e6de0bfbbb90bc65f844ea04123cf3aa731e18",
+    "src/semrta/simulation.py": "98361216d9b419de1adae6b8ac6a1549dc9792ded0695220f4ee41c7226d8c24",
+    "src/semrta/speech.py": "9beedfec8aaca43da982d57f6e646e85d1a7f694ce9b959a8658db4261db578c",
+    "src/semrta/uncertainty.py": "4047ef534d86db3fbc1b9d6ccfd89eba50aee99aa90713ddf2b48dedf2085035"
+  },
+  "study": "semrta-v2-fresh-2026-11-30",
+  "voices": [
+    "af_heart",
+    "am_adam"
+  ]
+}
