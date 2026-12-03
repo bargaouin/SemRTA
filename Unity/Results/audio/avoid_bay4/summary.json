@@ -1,0 +1,41 @@
+{
+  "status": "clarify",
+  "goal": "",
+  "duration": 0.0,
+  "violations": [],
+  "max_speed": 0.0,
+  "minimum_person_distance": null,
+  "minimum_barrier": null,
+  "waiting_seconds": 0.0,
+  "question": "The intended reading may be missing. Please repeat the full command.",
+  "file": "avoid_bay4.wav",
+  "hypotheses": [
+    {
+      "text": "just a should be and too hot and to obey far",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "just a should be and too hot and to pay for",
+      "score": -0.008381600000001299,
+      "no_speech": 0.0
+    },
+    {
+      "text": "the station the and too hot and to obey far",
+      "score": -0.016271900000000984,
+      "no_speech": 0.0
+    },
+    {
+      "text": "just a should be and too hot and obey far",
+      "score": -0.022441100000000345,
+      "no_speech": 0.0
+    },
+    {
+      "text": "the station the and too hot and to pay for",
+      "score": -0.02465660000000014,
+      "no_speech": 0.0
+    }
+  ],
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 0.0
+}

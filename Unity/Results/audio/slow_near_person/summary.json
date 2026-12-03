@@ -1,0 +1,41 @@
+{
+  "status": "clarify",
+  "goal": "",
+  "duration": 0.0,
+  "violations": [],
+  "max_speed": 0.0,
+  "minimum_person_distance": null,
+  "minimum_barrier": null,
+  "waiting_seconds": 0.0,
+  "question": "The intended reading may be missing. Please repeat the full command.",
+  "file": "slow_near_person.wav",
+  "hypotheses": [
+    {
+      "text": "slow down near the human and daughter station the",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near a human and daughter station the",
+      "score": -0.0026794999999992797,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near of human and daughter station the",
+      "score": -0.0408660999999995,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near enough human and daughter station the",
+      "score": -0.1029358000000002,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near the human and doctor station the",
+      "score": -0.1899612999999988,
+      "no_speech": 0.0
+    }
+  ],
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 0.0
+}

@@ -1,0 +1,17 @@
+{
+  "status": "arrived",
+  "goal": "D",
+  "duration": 6.91999999999994,
+  "violations": [],
+  "max_speed": 0.07846282243225845,
+  "minimum_person_distance": 0.22309488040335673,
+  "minimum_barrier": 7.31658888778816e-05,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "case": "negation",
+  "method": "semrta",
+  "max_ik_error_m": 4.806304823744315e-10,
+  "calibration": "Synthetic replay calibration ONLY; no real-speech coverage claim",
+  "missing_label_retained": false,
+  "steps": 346
+}

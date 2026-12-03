@@ -1,0 +1,13 @@
+{
+  "status": "arrived",
+  "goal": "D",
+  "duration": 6.91999999999994,
+  "violations": [],
+  "max_speed": 0.07846282243225845,
+  "minimum_person_distance": 0.22309488040335676,
+  "minimum_barrier": 7.31658888778816e-05,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "max_ik_error_m": 2.7225338396500815e-10,
+  "calibration": "UNCALIBRATED: all valid candidates retained"
+}

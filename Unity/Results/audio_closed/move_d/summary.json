@@ -1,0 +1,42 @@
+{
+  "status": "arrived",
+  "goal": "D",
+  "duration": 5.599999999999969,
+  "violations": [],
+  "max_speed": 0.07846282243225844,
+  "minimum_person_distance": 0.22000007705209404,
+  "minimum_barrier": 0.03517503390292731,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "file": "move_d.wav",
+  "hypotheses": [
+    {
+      "text": "go to station d",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "go to station b",
+      "score": -0.1051528999999988,
+      "no_speech": 0.0
+    }
+  ],
+  "initial_decision": {
+    "status": "clarify",
+    "goal": "",
+    "duration": 0.0,
+    "violations": [],
+    "max_speed": 0.0,
+    "minimum_person_distance": null,
+    "minimum_barrier": null,
+    "waiting_seconds": 0.0,
+    "question": "Which destination/event did you mean? B or D"
+  },
+  "operator_confirmation": {
+    "type": "scripted_operator_repeat",
+    "text": "Go to station D",
+    "note": "Explicit oracle confirmation for an integration test, not an ASR/model success"
+  },
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 5.734573780148733e-10
+}

@@ -1,0 +1,57 @@
+{
+  "status": "arrived",
+  "goal": "G",
+  "duration": 10.29999999999987,
+  "violations": [],
+  "max_speed": 0.07846282243225845,
+  "minimum_person_distance": 0.22203603311174513,
+  "minimum_barrier": 0.03607499999999998,
+  "waiting_seconds": 4.319999999999996,
+  "question": "",
+  "file": "wait_person.wav",
+  "hypotheses": [
+    {
+      "text": "after the human leaves bay two go to station g",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after the human leaves bay two go to station t",
+      "score": -0.01718140000000119,
+      "no_speech": 0.0
+    },
+    {
+      "text": "[unk] after the human leaves bay two go to station g",
+      "score": -0.060005200000000515,
+      "no_speech": 0.0
+    },
+    {
+      "text": "[unk] after the human leaves bay two go to station t",
+      "score": -0.0771866000000017,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after the human leaves bay two go to station d",
+      "score": -0.13205110000000103,
+      "no_speech": 0.0
+    }
+  ],
+  "initial_decision": {
+    "status": "clarify",
+    "goal": "",
+    "duration": 0.0,
+    "violations": [],
+    "max_speed": 0.0,
+    "minimum_person_distance": null,
+    "minimum_barrier": null,
+    "waiting_seconds": 0.0,
+    "question": "The intended reading may be missing. Please repeat the full command."
+  },
+  "operator_confirmation": {
+    "type": "scripted_operator_repeat",
+    "text": "After the human leaves bay two go to station G",
+    "note": "Explicit oracle confirmation for an integration test, not an ASR/model success"
+  },
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 1.1736990101800805e-09
+}

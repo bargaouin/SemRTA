@@ -1,0 +1,17 @@
+{
+  "status": "arrived",
+  "goal": "D",
+  "duration": 5.599999999999969,
+  "violations": [],
+  "max_speed": 0.07846282243225844,
+  "minimum_person_distance": 0.22000007705209404,
+  "minimum_barrier": 0.03517503390292731,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "case": "ambiguity",
+  "method": "one_best",
+  "max_ik_error_m": 5.734573780148733e-10,
+  "calibration": "1-best baseline; no set calibration",
+  "missing_label_retained": false,
+  "steps": 280
+}

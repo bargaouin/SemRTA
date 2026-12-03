@@ -1,0 +1,185 @@
+{
+  "source": "eSpeak NG synthetic speech decoded by real Vosk ASR; no LLM used",
+  "results": [
+    {
+      "file": "avoid_bay4.wav",
+      "hypotheses": [
+        {
+          "text": "just a should be and too hot and to obey far",
+          "score": 0.0,
+          "no_speech": 0.0
+        },
+        {
+          "text": "just a should be and too hot and to pay for",
+          "score": -0.008381600000001299,
+          "no_speech": 0.0
+        },
+        {
+          "text": "the station the and too hot and to obey far",
+          "score": -0.016271900000000984,
+          "no_speech": 0.0
+        },
+        {
+          "text": "just a should be and too hot and obey far",
+          "score": -0.022441100000000345,
+          "no_speech": 0.0
+        },
+        {
+          "text": "the station the and too hot and to pay for",
+          "score": -0.02465660000000014,
+          "no_speech": 0.0
+        }
+      ],
+      "status": "clarify",
+      "goal": "",
+      "duration": 0.0,
+      "violations": [],
+      "max_speed": 0.0,
+      "minimum_person_distance": null,
+      "minimum_barrier": null,
+      "waiting_seconds": 0.0,
+      "question": "The intended reading may be missing. Please repeat the full command.",
+      "calibration": "UNCALIBRATED: all valid candidates retained",
+      "max_ik_error_m": 0.0
+    },
+    {
+      "file": "move_b.wav",
+      "hypotheses": [
+        {
+          "text": "just a should be",
+          "score": 0.0,
+          "no_speech": 0.0
+        },
+        {
+          "text": "they just a should be",
+          "score": -0.08956829999999982,
+          "no_speech": 0.0
+        }
+      ],
+      "status": "clarify",
+      "goal": "",
+      "duration": 0.0,
+      "violations": [],
+      "max_speed": 0.0,
+      "minimum_person_distance": null,
+      "minimum_barrier": null,
+      "waiting_seconds": 0.0,
+      "question": "The intended reading may be missing. Please repeat the full command.",
+      "calibration": "UNCALIBRATED: all valid candidates retained",
+      "max_ik_error_m": 0.0
+    },
+    {
+      "file": "move_d.wav",
+      "hypotheses": [
+        {
+          "text": "the station the",
+          "score": 0.0,
+          "no_speech": 0.0
+        },
+        {
+          "text": "those are station the",
+          "score": -0.06417119999999983,
+          "no_speech": 0.0
+        },
+        {
+          "text": "station the",
+          "score": -0.12847439999999963,
+          "no_speech": 0.0
+        }
+      ],
+      "status": "clarify",
+      "goal": "",
+      "duration": 0.0,
+      "violations": [],
+      "max_speed": 0.0,
+      "minimum_person_distance": null,
+      "minimum_barrier": null,
+      "waiting_seconds": 0.0,
+      "question": "The intended reading may be missing. Please repeat the full command.",
+      "calibration": "UNCALIBRATED: all valid candidates retained",
+      "max_ik_error_m": 0.0
+    },
+    {
+      "file": "slow_near_person.wav",
+      "hypotheses": [
+        {
+          "text": "slow down near the human and daughter station the",
+          "score": 0.0,
+          "no_speech": 0.0
+        },
+        {
+          "text": "slow down near a human and daughter station the",
+          "score": -0.0026794999999992797,
+          "no_speech": 0.0
+        },
+        {
+          "text": "slow down near of human and daughter station the",
+          "score": -0.0408660999999995,
+          "no_speech": 0.0
+        },
+        {
+          "text": "slow down near enough human and daughter station the",
+          "score": -0.1029358000000002,
+          "no_speech": 0.0
+        },
+        {
+          "text": "slow down near the human and doctor station the",
+          "score": -0.1899612999999988,
+          "no_speech": 0.0
+        }
+      ],
+      "status": "clarify",
+      "goal": "",
+      "duration": 0.0,
+      "violations": [],
+      "max_speed": 0.0,
+      "minimum_person_distance": null,
+      "minimum_barrier": null,
+      "waiting_seconds": 0.0,
+      "question": "The intended reading may be missing. Please repeat the full command.",
+      "calibration": "UNCALIBRATED: all valid candidates retained",
+      "max_ik_error_m": 0.0
+    },
+    {
+      "file": "wait_person.wav",
+      "hypotheses": [
+        {
+          "text": "after a few and leaves bay to doctor station t",
+          "score": 0.0,
+          "no_speech": 0.0
+        },
+        {
+          "text": "after a few and leaves bay to dr station t",
+          "score": -0.052140800000000806,
+          "no_speech": 0.0
+        },
+        {
+          "text": "after a few and leave bay to doctor station t",
+          "score": -0.06114350000000002,
+          "no_speech": 0.0
+        },
+        {
+          "text": "after a few been leaving bay to doctor station t",
+          "score": -0.06580510000000003,
+          "no_speech": 0.0
+        },
+        {
+          "text": "after a few and leaves bay to doctor station tea",
+          "score": -0.07835089999999809,
+          "no_speech": 0.0
+        }
+      ],
+      "status": "clarify",
+      "goal": "",
+      "duration": 0.0,
+      "violations": [],
+      "max_speed": 0.0,
+      "minimum_person_distance": null,
+      "minimum_barrier": null,
+      "waiting_seconds": 0.0,
+      "question": "The intended reading may be missing. Please repeat the full command.",
+      "calibration": "UNCALIBRATED: all valid candidates retained",
+      "max_ik_error_m": 0.0
+    }
+  ]
+}

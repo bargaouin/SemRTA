@@ -1,0 +1,17 @@
+{
+  "status": "clarify",
+  "goal": "",
+  "duration": 0.0,
+  "violations": [],
+  "max_speed": 0.0,
+  "minimum_person_distance": null,
+  "minimum_barrier": null,
+  "waiting_seconds": 0.0,
+  "question": "Choose one full interpretation before proceeding.",
+  "case": "ambiguity",
+  "method": "collapse",
+  "max_ik_error_m": 0.0,
+  "calibration": "Synthetic replay calibration ONLY; no real-speech coverage claim",
+  "missing_label_retained": false,
+  "steps": 0
+}

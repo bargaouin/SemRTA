@@ -1,0 +1,47 @@
+{
+  "status": "arrived",
+  "goal": "E",
+  "duration": 5.879999999999963,
+  "violations": [],
+  "max_speed": 0.07846282243225847,
+  "minimum_person_distance": 0.22263202698386708,
+  "minimum_barrier": 0.03607499999999999,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "file": "slow_near_person.wav",
+  "hypotheses": [
+    {
+      "text": "slow down near the human and go to station e",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near the human and go to station d",
+      "score": -0.03977659999999901,
+      "no_speech": 0.0
+    },
+    {
+      "text": "slow down near the human and go to station the",
+      "score": -0.1040161000000012,
+      "no_speech": 0.0
+    }
+  ],
+  "initial_decision": {
+    "status": "clarify",
+    "goal": "",
+    "duration": 0.0,
+    "violations": [],
+    "max_speed": 0.0,
+    "minimum_person_distance": null,
+    "minimum_barrier": null,
+    "waiting_seconds": 0.0,
+    "question": "The intended reading may be missing. Please repeat the full command."
+  },
+  "operator_confirmation": {
+    "type": "scripted_operator_repeat",
+    "text": "Slow down near the human and go to station E",
+    "note": "Explicit oracle confirmation for an integration test, not an ASR/model success"
+  },
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 3.694020162699777e-10
+}

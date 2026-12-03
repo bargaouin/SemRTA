@@ -1,0 +1,17 @@
+{
+  "status": "arrived",
+  "goal": "G",
+  "duration": 10.29999999999987,
+  "violations": [],
+  "max_speed": 0.07846282243225845,
+  "minimum_person_distance": 0.22203603311174513,
+  "minimum_barrier": 0.03607499999999998,
+  "waiting_seconds": 4.319999999999996,
+  "question": "",
+  "case": "temporal",
+  "method": "collapse",
+  "max_ik_error_m": 1.1736990101800805e-09,
+  "calibration": "Synthetic replay calibration ONLY; no real-speech coverage claim",
+  "missing_label_retained": false,
+  "steps": 515
+}

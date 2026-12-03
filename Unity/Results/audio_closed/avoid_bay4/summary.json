@@ -1,0 +1,42 @@
+{
+  "status": "arrived",
+  "goal": "D",
+  "duration": 6.91999999999994,
+  "violations": [],
+  "max_speed": 0.07846282243225845,
+  "minimum_person_distance": 0.22309488040335673,
+  "minimum_barrier": 7.31658888778816e-05,
+  "waiting_seconds": 0.0,
+  "question": "",
+  "file": "avoid_bay4.wav",
+  "hypotheses": [
+    {
+      "text": "go to station d and do not enter bay four",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "go to station b and do not enter bay four",
+      "score": -0.07707519999999875,
+      "no_speech": 0.0
+    }
+  ],
+  "initial_decision": {
+    "status": "clarify",
+    "goal": "",
+    "duration": 0.0,
+    "violations": [],
+    "max_speed": 0.0,
+    "minimum_person_distance": null,
+    "minimum_barrier": null,
+    "waiting_seconds": 0.0,
+    "question": "Which destination/event did you mean? B or D"
+  },
+  "operator_confirmation": {
+    "type": "scripted_operator_repeat",
+    "text": "Go to station D and do not enter bay four",
+    "note": "Explicit oracle confirmation for an integration test, not an ASR/model success"
+  },
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 4.806304823744315e-10
+}

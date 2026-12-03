@@ -1,0 +1,31 @@
+{
+  "status": "clarify",
+  "goal": "",
+  "duration": 0.0,
+  "violations": [],
+  "max_speed": 0.0,
+  "minimum_person_distance": null,
+  "minimum_barrier": null,
+  "waiting_seconds": 0.0,
+  "question": "The intended reading may be missing. Please repeat the full command.",
+  "file": "move_d.wav",
+  "hypotheses": [
+    {
+      "text": "the station the",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "those are station the",
+      "score": -0.06417119999999983,
+      "no_speech": 0.0
+    },
+    {
+      "text": "station the",
+      "score": -0.12847439999999963,
+      "no_speech": 0.0
+    }
+  ],
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 0.0
+}

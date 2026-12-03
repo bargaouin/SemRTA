@@ -1,0 +1,41 @@
+{
+  "status": "clarify",
+  "goal": "",
+  "duration": 0.0,
+  "violations": [],
+  "max_speed": 0.0,
+  "minimum_person_distance": null,
+  "minimum_barrier": null,
+  "waiting_seconds": 0.0,
+  "question": "The intended reading may be missing. Please repeat the full command.",
+  "file": "wait_person.wav",
+  "hypotheses": [
+    {
+      "text": "after a few and leaves bay to doctor station t",
+      "score": 0.0,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after a few and leaves bay to dr station t",
+      "score": -0.052140800000000806,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after a few and leave bay to doctor station t",
+      "score": -0.06114350000000002,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after a few been leaving bay to doctor station t",
+      "score": -0.06580510000000003,
+      "no_speech": 0.0
+    },
+    {
+      "text": "after a few and leaves bay to doctor station tea",
+      "score": -0.07835089999999809,
+      "no_speech": 0.0
+    }
+  ],
+  "calibration": "UNCALIBRATED: all valid candidates retained",
+  "max_ik_error_m": 0.0
+}

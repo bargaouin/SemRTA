@@ -1,0 +1,8 @@
+{
+  "Assets/Scripts/UDPCOMM.cs": "c5eb4c357b861c26dacb851706fa684f838376744b3c3e0d8886fb1db9f7d1e5",
+  "Assets/UdpServerController.cs": "36076e771767c0be2f08c55b93fbc9391b25ab7a64ea6603875a0f0246d72d0e",
+  "Assets/TCPReciver.cs": "8312d3c8531c2fb508e6612c8f2e0dcb9f98068cc5151a3b53ddc8ee3ea6553f",
+  "Assets/Scripts/EgmCommunication.cs": "bee8a0bf9a84d478774368b10b1dc4bb1446901bce0af18606bfa77974e04b2c",
+  "Assets/Scripts/Egm.cs": "00efdb7e590bc78fe9d09efdcda5431da6140c7ca24efe831509511e9fa6aa83",
+  "Assets/JointDataSender.cs": "4f868a77d8e62d7fa6f05512a183ae77b0699315ee790faf9e309b9643da550d"
+}
