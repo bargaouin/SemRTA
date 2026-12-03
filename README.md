@@ -57,4 +57,4 @@ To launch the full evaluation on an Athena-compatible Slurm installation with th
 bash scripts/submit_frozen_v2_study.sh
 ```
 
-The Slurm scripts specify the Athena partition, Python module, GPU request, and virtual environment. Adapt these settings for another cluster. The fresh run generates its own audio and per-recording outputs. The checked-in tables summarize the paper run.
+The Slurm scripts specify the Athena partition, Python module, GPU request, and virtual environment. Adapt these settings for another cluster. The fresh run generates its own audio and per-recording outputs. The checked-in tables summarize the study run.
