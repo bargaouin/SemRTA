@@ -3,7 +3,7 @@
 **Runtime Assurance for Destination Ambiguity in Spoken Robot Commands**  
 Jimmy Le, Nourchene Bargaoui · Virginia Commonwealth University
 
-[Paper (PDF)](docs/SemRTA.pdf) · [Unity demo and scenario record (PDF)](docs/demo/SemRTA_Unity_Demo_Scenarios.pdf) · [Evaluation results](results/frozen_v2_fresh/aggregate/RESULTS.md) · [Study protocol](docs/FROZEN_V2_PROTOCOL.md)
+[Unity demo and scenario record (PDF)](docs/demo/SemRTA_Unity_Demo_Scenarios.pdf) · [Evaluation results](results/frozen_v2_fresh/aggregate/RESULTS.md) · [Study protocol](docs/FROZEN_V2_PROTOCOL.md)
 
 A robot can follow a collision-free path to the wrong destination after mishearing a spoken command. SemRTA pools five Whisper transcripts into candidate task contracts. When the retained contracts agree on a goal and their motion constraints are compatible, the robot can proceed under the combined restrictions. A disagreement about the destination can trigger a hold and a clarification request.
 
