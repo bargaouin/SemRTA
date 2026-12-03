@@ -1,0 +1,9 @@
+{
+    "nonce": "5dae301e22b14dffb0281a53f9951d91",
+    "kind": "run",
+    "case_id": "",
+    "text": "Go to station D and do not enter bay four",
+    "method": "semrta",
+    "audio_path": "",
+    "extractor": "grammar"
+}

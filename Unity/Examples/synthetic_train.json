@@ -1,0 +1,2162 @@
+[
+  {
+    "group": "train-0",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.7924870115530867,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-1",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.1316219450818769,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-2",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.27394174399121873,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-3",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.1372134535805,
+        "no_speech": 0.9168690763141014
+      }
+    ]
+  },
+  {
+    "group": "train-4",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0.03547335281808306,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-5",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.28032561800345335,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-6",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.2833519929124674,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-7",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.72881099529218,
+        "no_speech": 0.9216519797942111
+      }
+    ]
+  },
+  {
+    "group": "train-8",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0.0540991035591305,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-9",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.36203403471613627,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-10",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.24204369841479367,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-11",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.50936878340406,
+        "no_speech": 0.8151473488800353
+      }
+    ]
+  },
+  {
+    "group": "train-12",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.9033478334211171,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-13",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.2568216838422014,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-14",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.31443439978641424,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-15",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.742529596287472,
+        "no_speech": 0.7974281120607601
+      }
+    ]
+  },
+  {
+    "group": "train-16",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.24136954047961756,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-17",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.002305985495356655,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-18",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.199152762093176,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-19",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.613270288639526,
+        "no_speech": 0.7972129945893263
+      }
+    ]
+  },
+  {
+    "group": "train-20",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.03288410781960782,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-21",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.006109453656647612,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-22",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.18118277237826397,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-23",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.945612213368793,
+        "no_speech": 0.8009626416190728
+      }
+    ]
+  },
+  {
+    "group": "train-24",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.11335089002376209,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-25",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.23424852000278817,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-26",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.15650312559560026,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-27",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.265925644022374,
+        "no_speech": 0.7323049089161799
+      }
+    ]
+  },
+  {
+    "group": "train-28",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.40093400329062445,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-29",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.20688858977682362,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-30",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.17949278484720127,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-31",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -22.036195329132603,
+        "no_speech": 0.8040373105863965
+      }
+    ]
+  },
+  {
+    "group": "train-32",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.3053591398480534,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-33",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.21093407523066623,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-34",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.06396604872602107,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-35",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -22.546421884597958,
+        "no_speech": 0.8375330018860463
+      }
+    ]
+  },
+  {
+    "group": "train-36",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.6272211646881201,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-37",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.1989236762931726,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-38",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.12839813738465966,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-39",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.89481757335262,
+        "no_speech": 0.891318351535058
+      }
+    ]
+  },
+  {
+    "group": "train-40",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0.05466901424351711,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-41",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.3317036859785626,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-42",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.18606384425262187,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-43",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.946562617932635,
+        "no_speech": 0.945784460772304
+      }
+    ]
+  },
+  {
+    "group": "train-44",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.10037408908114409,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-45",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.36460541462741297,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-46",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.14300096815687763,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-47",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.040061920409418,
+        "no_speech": 0.7828843182776354
+      }
+    ]
+  },
+  {
+    "group": "train-48",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.6683805824739504,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-49",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.3027758860149369,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-50",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.2680908304968741,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-51",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -26.61864444352624,
+        "no_speech": 0.9770640633688958
+      }
+    ]
+  },
+  {
+    "group": "train-52",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0.003917014909189165,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-53",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.03862833739753746,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-54",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.17589328020300915,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-55",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.63363498427317,
+        "no_speech": 0.9419880223503143
+      }
+    ]
+  },
+  {
+    "group": "train-56",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.23743667179444106,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-57",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.3028369162020359,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-58",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.36565622703134004,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-59",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.81319116100454,
+        "no_speech": 0.9279619868766096
+      }
+    ]
+  },
+  {
+    "group": "train-60",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.3849231109978992,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-61",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.009343039722742641,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-62",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.382570371878699,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-63",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.222156048521782,
+        "no_speech": 0.716610491613156
+      }
+    ]
+  },
+  {
+    "group": "train-64",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.8087779867629391,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-65",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.23499036864481188,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-66",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.36299899778531874,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-67",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.694114297361462,
+        "no_speech": 0.9137913265713886
+      }
+    ]
+  },
+  {
+    "group": "train-68",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": -0.17537404791983247,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-69",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.20710482555382295,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-70",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.31565566123204436,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-71",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.33474189120827,
+        "no_speech": 0.9697111108141196
+      }
+    ]
+  },
+  {
+    "group": "train-72",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0.08435389468608112,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-73",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.022599811131315817,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-74",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.3720910645093298,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-75",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.94151513096036,
+        "no_speech": 0.8493350504082952
+      }
+    ]
+  },
+  {
+    "group": "train-76",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.18305901214731657,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-77",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.26302429805683136,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-78",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.1475953564663331,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-79",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.54083547360362,
+        "no_speech": 0.9867497951007187
+      }
+    ]
+  },
+  {
+    "group": "train-80",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.48592474716313194,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-81",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.37596264120805084,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-82",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.20766887129963157,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-83",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.54483406857993,
+        "no_speech": 0.833343284917261
+      }
+    ]
+  },
+  {
+    "group": "train-84",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.5189672357684911,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-85",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.262436112365432,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-86",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.015458266390116548,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-87",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.649214057609328,
+        "no_speech": 0.9122702144724063
+      }
+    ]
+  },
+  {
+    "group": "train-88",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.5819268163560076,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-89",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.2637286734200027,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-90",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.0014905284622103165,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-91",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.924764328299524,
+        "no_speech": 0.8191700526981479
+      }
+    ]
+  },
+  {
+    "group": "train-92",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.7301811390187458,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-93",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.20356923135624028,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-94",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.06806652495154525,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-95",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.86689314357537,
+        "no_speech": 0.7853192701379067
+      }
+    ]
+  },
+  {
+    "group": "train-96",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.5112190092847789,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-97",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.3100171598154255,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-98",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.26494925330129127,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-99",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.825388813948347,
+        "no_speech": 0.9843819573975054
+      }
+    ]
+  },
+  {
+    "group": "train-100",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0.04848473601929548,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-101",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.1381619998624039,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-102",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.025611085941136813,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-103",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.37672911424752,
+        "no_speech": 0.8122046759902873
+      }
+    ]
+  },
+  {
+    "group": "train-104",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.8568748613689254,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-105",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.2272376974148104,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-106",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.03676071559391131,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-107",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.100828493388555,
+        "no_speech": 0.9558614479888468
+      }
+    ]
+  },
+  {
+    "group": "train-108",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": -0.051815834938094496,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-109",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.2879685512063054,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-110",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.33513904624567137,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-111",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.126335565736973,
+        "no_speech": 0.7544581259529765
+      }
+    ]
+  },
+  {
+    "group": "train-112",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.11128096848036606,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-113",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.07743213727099413,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-114",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.17930269631648918,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-115",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -22.064532534273955,
+        "no_speech": 0.9772882348668921
+      }
+    ]
+  },
+  {
+    "group": "train-116",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.05246219970274768,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-117",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.15885262289291197,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-118",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.23707796225293737,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-119",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.478853968718337,
+        "no_speech": 0.863252195043072
+      }
+    ]
+  },
+  {
+    "group": "train-120",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": -0.2176476096209473,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-121",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.17103361028749475,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-122",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.015410949146161035,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-123",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.223449649402717,
+        "no_speech": 0.9220322056039015
+      }
+    ]
+  },
+  {
+    "group": "train-124",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.5388664962872014,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-125",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.10053744179312085,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-126",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.0941853368326781,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-127",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.370272774452857,
+        "no_speech": 0.7030587319863285
+      }
+    ]
+  },
+  {
+    "group": "train-128",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.5761815452819521,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-129",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.1030129112312621,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-130",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.35890275567836394,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-131",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.413635495900017,
+        "no_speech": 0.9220478150327167
+      }
+    ]
+  },
+  {
+    "group": "train-132",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.01852557979448599,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-133",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.34193343314185193,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-134",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.39834448519550664,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-135",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.317056476476477,
+        "no_speech": 0.9772193128293563
+      }
+    ]
+  },
+  {
+    "group": "train-136",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0.08465733428654043,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-137",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.3906710111701228,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-138",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.16108585459390792,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-139",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.803471147501327,
+        "no_speech": 0.7452898861684452
+      }
+    ]
+  },
+  {
+    "group": "train-140",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.4544189548492894,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-141",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.2597024010266136,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-142",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.3465151070162764,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-143",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -26.454676392629274,
+        "no_speech": 0.7550882778604643
+      }
+    ]
+  },
+  {
+    "group": "train-144",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.340406931592237,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-145",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.38727976045654633,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-146",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.03811802058849478,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-147",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.168755101272854,
+        "no_speech": 0.8625759894405134
+      }
+    ]
+  },
+  {
+    "group": "train-148",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": -0.9972971579130622,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-149",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.17427952646577458,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-150",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.37161311511903106,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-151",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.76217972067912,
+        "no_speech": 0.8174204959294405
+      }
+    ]
+  },
+  {
+    "group": "train-152",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0.041790723126117424,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-153",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.06016896353257328,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-154",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.020177263064315776,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-155",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.802916560341608,
+        "no_speech": 0.751419477897311
+      }
+    ]
+  },
+  {
+    "group": "train-156",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.691739194252172,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-157",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.27334485999396474,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-158",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.30202537127222573,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "train-159",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -26.27643263447499,
+        "no_speech": 0.8764622789262034
+      }
+    ]
+  }
+]

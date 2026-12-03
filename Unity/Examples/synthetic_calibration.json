@@ -1,0 +1,1082 @@
+[
+  {
+    "group": "calibration-0",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": -0.3578111055441525,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-1",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.15420752525607,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-2",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.024732302634403402,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-3",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.211252830199573,
+        "no_speech": 0.8266404652408974
+      }
+    ]
+  },
+  {
+    "group": "calibration-4",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.5249078028938025,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-5",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.21174106768189388,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-6",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.16468568077881096,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-7",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -26.533835981503458,
+        "no_speech": 0.9356294604736252
+      }
+    ]
+  },
+  {
+    "group": "calibration-8",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.2872672396152266,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-9",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.32717391654231576,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-10",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.23499016755169688,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-11",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.31353030406547,
+        "no_speech": 0.8117078492116591
+      }
+    ]
+  },
+  {
+    "group": "calibration-12",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.9902561678250505,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-13",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.1219902567321906,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-14",
+    "truth": "Go to station G and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station G and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G and do not enter bay four",
+        "score": -0.3810733213050452,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-15",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.052064195070965,
+        "no_speech": 0.9389133417140811
+      }
+    ]
+  },
+  {
+    "group": "calibration-16",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.7731748351216555,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-17",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.20297877511664444,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-18",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.13957186006248706,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-19",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -26.11540972049783,
+        "no_speech": 0.87561387838125
+      }
+    ]
+  },
+  {
+    "group": "calibration-20",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": -0.9803396316767485,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-21",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.12503019155188255,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-22",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.09195699180788364,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-23",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.6089440353795,
+        "no_speech": 0.7975096842442563
+      }
+    ]
+  },
+  {
+    "group": "calibration-24",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.27820876430622576,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-25",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.20106374688342366,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-26",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.22508617423342084,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-27",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.72545563044929,
+        "no_speech": 0.9127853911253987
+      }
+    ]
+  },
+  {
+    "group": "calibration-28",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.5735747022063195,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-29",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D",
+        "score": -0.14675734083616326,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-30",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.1304002478082652,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-31",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.043456109037695,
+        "no_speech": 0.7926843893610592
+      }
+    ]
+  },
+  {
+    "group": "calibration-32",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.8426914256154534,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-33",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.12724305010280945,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-34",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.0483452949920512,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-35",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -27.43255353236647,
+        "no_speech": 0.9234264603072444
+      }
+    ]
+  },
+  {
+    "group": "calibration-36",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0.05045928473823613,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-37",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.2567641682620928,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-38",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.29275833056133244,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-39",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -20.089332506292468,
+        "no_speech": 0.9684638106567911
+      }
+    ]
+  },
+  {
+    "group": "calibration-40",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.3113424270086306,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-41",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "Go to station T",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.3045064427573674,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-42",
+    "truth": "Go to station E and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station E and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E and do not enter bay four",
+        "score": -0.39736585327674473,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-43",
+    "truth": "Go to station T",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.403788065449856,
+        "no_speech": 0.9462455172081877
+      }
+    ]
+  },
+  {
+    "group": "calibration-44",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.842612568079728,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-45",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.18816029381006125,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-46",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.16667863083542864,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-47",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.27915104755571,
+        "no_speech": 0.727041598408103
+      }
+    ]
+  },
+  {
+    "group": "calibration-48",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": -0.020448589962698716,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-49",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.1855733165031903,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-50",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.15369324864659745,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-51",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -22.259659819878934,
+        "no_speech": 0.9794844255772182
+      }
+    ]
+  },
+  {
+    "group": "calibration-52",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.7250070783903397,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-53",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.1768453173180877,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-54",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.3692589777624035,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-55",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -25.94117336583494,
+        "no_speech": 0.9217897646599926
+      }
+    ]
+  },
+  {
+    "group": "calibration-56",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.3967128623935665,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-57",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.013561803763983526,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-58",
+    "truth": "Go to station P and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station P and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P and do not enter bay four",
+        "score": -0.048129770695514607,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-59",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.07340181126257,
+        "no_speech": 0.712882057636614
+      }
+    ]
+  },
+  {
+    "group": "calibration-60",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.36162333500522326,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-61",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "Go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.2252278203720294,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-62",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.2260465235221687,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-63",
+    "truth": "Go to station G",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -23.39659245671894,
+        "no_speech": 0.8917224794333816
+      }
+    ]
+  },
+  {
+    "group": "calibration-64",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.7321629391983655,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-65",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station G",
+        "score": -0.13518838968220265,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-66",
+    "truth": "Go to station B and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station B and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B and do not enter bay four",
+        "score": -0.3680483382674777,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-67",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -22.286366958005246,
+        "no_speech": 0.947559744082391
+      }
+    ]
+  },
+  {
+    "group": "calibration-68",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": -0.790182967028636,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-69",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station E",
+        "score": -0.20308730077959028,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-70",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.2138692152597521,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-71",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.237404561176653,
+        "no_speech": 0.731731672201939
+      }
+    ]
+  },
+  {
+    "group": "calibration-72",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": -0.637717375554208,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-73",
+    "truth": "Go to station P",
+    "hypotheses": [
+      {
+        "text": "Go to station P",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T",
+        "score": -0.19232959792146717,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-74",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.07285027179304976,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-75",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -21.232135067990058,
+        "no_speech": 0.728586280445438
+      }
+    ]
+  },
+  {
+    "group": "calibration-76",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": -0.8420121274235501,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-77",
+    "truth": "Go to station B",
+    "hypotheses": [
+      {
+        "text": "Go to station B",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station P",
+        "score": -0.06558874478981908,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-78",
+    "truth": "Go to station T and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station T and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station T and do not enter bay four",
+        "score": -0.25853492705104786,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "group": "calibration-79",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "unrecognized speech",
+        "score": -24.607955340771166,
+        "no_speech": 0.7448051978754416
+      }
+    ]
+  }
+]

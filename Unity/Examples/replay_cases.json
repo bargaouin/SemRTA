@@ -1,0 +1,97 @@
+[
+  {
+    "id": "negation",
+    "name": "Dropped NOT: keep bay 4 forbidden",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": -0.12,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ambiguity",
+    "name": "B versus D: ask first",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "Go to station D",
+        "score": 0,
+        "no_speech": 0.0
+      },
+      {
+        "text": "Go to station B",
+        "score": -0.1,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "id": "slow",
+    "name": "Slow down near the moving virtual person",
+    "truth": "Slow down near the human and go to station G",
+    "hypotheses": [
+      {
+        "text": "Slow down near the human and go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "id": "temporal",
+    "name": "Wait until the person leaves bay 2",
+    "truth": "After the human leaves bay two go to station G",
+    "hypotheses": [
+      {
+        "text": "After the human leaves bay two go to station G",
+        "score": 0,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "id": "missing",
+    "name": "Missing reading: request a repeat",
+    "truth": "Go to station D",
+    "hypotheses": [
+      {
+        "text": "purple sandwich sideways",
+        "score": -25,
+        "no_speech": 0.92
+      }
+    ]
+  },
+  {
+    "id": "plain",
+    "name": "Unambiguous move to station E",
+    "truth": "Go to station E",
+    "hypotheses": [
+      {
+        "text": "Go to station E",
+        "score": 0,
+        "no_speech": 0.0
+      }
+    ]
+  },
+  {
+    "id": "blocked",
+    "name": "Destination inside a forbidden region",
+    "truth": "Go to station D and do not enter bay four",
+    "hypotheses": [
+      {
+        "text": "Go to station D and do not enter bay four",
+        "score": 0,
+        "no_speech": 0.0
+      }
+    ],
+    "blocked_goal": true
+  }
+]
