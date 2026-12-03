@@ -1,7 +1,7 @@
 # SemRTA
 
 **Runtime Assurance for Destination Ambiguity in Spoken Robot Commands**  
-Jimmy Le, Nourchene Bargaoui, and Tamer Nadeem · Virginia Commonwealth University
+Jimmy Le, Nourchene Bargaoui · Virginia Commonwealth University
 
 [Paper (PDF)](docs/SemRTA.pdf) · [Unity demo and scenario record (PDF)](docs/demo/SemRTA_Unity_Demo_Scenarios.pdf) · [Evaluation results](results/frozen_v2_fresh/aggregate/RESULTS.md) · [Study protocol](docs/FROZEN_V2_PROTOCOL.md)
 
